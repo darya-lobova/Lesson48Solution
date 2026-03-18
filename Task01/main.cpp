@@ -1,6 +1,8 @@
 #include "util.h"
 
 int main() {
+	srand(time(NULL));
+
 	int array[DEFAULT_SIZE];
 	int size;
 
@@ -9,13 +11,19 @@ int main() {
 
 	init_random(array, size, 0, 100);
 
-	print("Before sorting:\n");
-	print(convert(array, size));
+	//print("Before sorting:\n");
+	//print(convert(array, size));
 
-	sort_bubble(array, size);
+	long long start = time(NULL);
 
-	print("\n\nAfter sorting:\n");
-	print(convert(array, size));
+	sort_bubble(array, size); 
+
+	long long finish = time(NULL);
+
+	print(get_time(start, finish));
+	
+	/*print("\n\nAfter sorting:\n");
+	print(convert(array, size));*/
 
 	return 0;
 }

@@ -1,7 +1,7 @@
 #include <iostream>
 #include <string>
 
-#define DEFAULT_SIZE 100
+#define DEFAULT_SIZE 100000
 
 using namespace std;
 
